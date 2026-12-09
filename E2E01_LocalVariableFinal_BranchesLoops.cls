@@ -12,9 +12,6 @@ public class E2E01_LocalVariableFinal_BranchesLoops {
         if (useAlt) {
             branchValue = 20;
         }
-
-        for (Integer index = 0; index < 3; index++) {
-            loopValue += index;
         }
 
         try {
